@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-arabic {
+  font-family: 'Amiri', 'Traditional Arabic', 'Scheherazade New', serif;
+}
+
+/* Custom Teleprompter Flip Classes */
+.teleprompter-flip-x {
+  transform: scaleX(-1);
+}
+
+.teleprompter-flip-y {
+  transform: scaleY(-1);
+}
+
+.teleprompter-flip-both {
+  transform: scale(-1, -1);
+}
+
+/* Print Stylesheet for Speech Handout */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .page-break-after {
+    page-break-after: always;
+  }
+}
+
+/* Hide scrollbar for clean teleprompter */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

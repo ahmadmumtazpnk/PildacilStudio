@@ -1,0 +1,6 @@
+{
+  "name": "PildacilStudio",
+  "description": "Generator naskah pidato Dai Cilik SDIT berbasis AI Gemini dan Teleprompter latihan interaktif dengan kontrol kecepatan scroll.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
